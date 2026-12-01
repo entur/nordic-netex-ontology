@@ -49,11 +49,7 @@ nordic:Codespace_CardinalityShape a sh:NodeShape ;
 
 nordic:DayTypeAssignment_CardinalityShape a sh:NodeShape ;
     rdfs:label "DayTypeAssignment: generated from profile:cardinality" ;
-    sh:property [ sh:description "DayTypeAssignment/isAvailable is 1..1 in the profile; the XSD allows 0..1." ;
-            sh:minCount 1 ;
-            sh:name "isAvailable" ;
-            sh:path netex:isAvailable ],
-        [ sh:description "DayTypeAssignment/@order is 1..1 in the profile; the XSD allows 0..1." ;
+    sh:property [ sh:description "DayTypeAssignment/@order is 1..1 in the profile; the XSD allows 0..1." ;
             sh:minCount 1 ;
             sh:name "@order" ;
             sh:path <https://netex-cen.eu/ontology#@order> ],
