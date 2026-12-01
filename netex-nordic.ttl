@@ -318,8 +318,8 @@ nordic:DayTypeAssignment a profile:ProfileClass ;
     profile:memberOf nordic:DayTypeAssignment ;
     profile:element "isAvailable" ;
     profile:path "DayTypeAssignment/isAvailable" ;
-    profile:cardinality "1..1" ;
-    skos:definition "`true` = DayType is active; `false` = DayType is suppressed on this date/period"@en ;
+    profile:cardinality "0..1" ;
+    skos:definition "`true` = DayType is active; `false` = DayType is suppressed on this date/period. Defaults to `true` when omitted"@en ;
     nordic:provenance nordic:Baseline .
 
 ## --- DestinationDisplay (NP) ---
@@ -1008,8 +1008,15 @@ nordic:LinkSequenceProjection a profile:ProfileClass ;
     profile:memberOf nordic:LinkSequenceProjection ;
     profile:element "gml:posList" ;
     profile:path "LinkSequenceProjection/gml:LineString/gml:posList" ;
-    profile:cardinality "1..1" ;
-    skos:definition "Ordered coordinate pairs defining the line shape"@en ;
+    profile:cardinality "0..1" ;
+    skos:definition "Ordered coordinate pairs defining the line shape. Alternative to a sequence of gml:pos"@en ;
+    nordic:provenance nordic:Baseline .
+[] a profile:ProfileMember ;
+    profile:memberOf nordic:LinkSequenceProjection ;
+    profile:element "gml:pos" ;
+    profile:path "LinkSequenceProjection/gml:LineString/gml:pos" ;
+    profile:cardinality "0..*" ;
+    skos:definition "One coordinate pair per point, in order. Alternative to gml:posList"@en ;
     nordic:provenance nordic:Baseline .
 
 ## --- Network (NP) ---
