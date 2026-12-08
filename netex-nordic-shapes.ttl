@@ -271,8 +271,8 @@ nordic:Line_CardinalityShape a sh:NodeShape ;
                             sh:in ( "helicopterService" "domesticFlight" "internationalFlight" "unknown" ) ;
                             sh:name "AirSubmode" ;
                             sh:path netex:airSubmode ],
-                        [ sh:description "Line/TransportSubmode/BusSubmode is 0..1 in the profile; the XSD allows 0..1. Allowed values: airportLinkBus, expressBus, localBus, nightBus, railReplacementBus, regionalBus, schoolBus, sightseeingBus, shuttleBus, unknown (the XSD allows 19)." ;
-                            sh:in ( "airportLinkBus" "expressBus" "localBus" "nightBus" "railReplacementBus" "regionalBus" "schoolBus" "sightseeingBus" "shuttleBus" "unknown" ) ;
+                        [ sh:description "Line/TransportSubmode/BusSubmode is 0..1 in the profile; the XSD allows 0..1. Allowed values: airportLinkBus, expressBus, localBus, nightBus, railReplacementBus, regionalBus, schoolBus, sightseeingBus, shuttleBus, schoolAndPublicServiceBus, unknown (the XSD allows 19)." ;
+                            sh:in ( "airportLinkBus" "expressBus" "localBus" "nightBus" "railReplacementBus" "regionalBus" "schoolBus" "sightseeingBus" "shuttleBus" "schoolAndPublicServiceBus" "unknown" ) ;
                             sh:name "BusSubmode" ;
                             sh:path netex:busSubmode ],
                         [ sh:description "Line/TransportSubmode/CoachSubmode is 0..1 in the profile; the XSD allows 0..1. Allowed values: internationalCoach, nationalCoach, touristCoach, unknown (the XSD allows 11)." ;
@@ -737,8 +737,8 @@ nordic:ServiceJourney_CardinalityShape a sh:NodeShape ;
                             sh:name "AirSubmode" ;
                             sh:path netex:airSubmode ;
                             sh:severity sh:Warning ],
-                        [ sh:description "ServiceJourney/TransportSubmode/BusSubmode is 0..1 in the profile; the XSD allows 0..1. Allowed values: airportLinkBus, expressBus, localBus, nightBus, railReplacementBus, regionalBus, schoolBus, sightseeingBus, shuttleBus, unknown (the XSD allows 19)." ;
-                            sh:in ( "airportLinkBus" "expressBus" "localBus" "nightBus" "railReplacementBus" "regionalBus" "schoolBus" "sightseeingBus" "shuttleBus" "unknown" ) ;
+                        [ sh:description "ServiceJourney/TransportSubmode/BusSubmode is 0..1 in the profile; the XSD allows 0..1. Allowed values: airportLinkBus, expressBus, localBus, nightBus, railReplacementBus, regionalBus, schoolBus, sightseeingBus, shuttleBus, schoolAndPublicServiceBus, unknown (the XSD allows 19)." ;
+                            sh:in ( "airportLinkBus" "expressBus" "localBus" "nightBus" "railReplacementBus" "regionalBus" "schoolBus" "sightseeingBus" "shuttleBus" "schoolAndPublicServiceBus" "unknown" ) ;
                             sh:name "BusSubmode" ;
                             sh:path netex:busSubmode ;
                             sh:severity sh:Warning ],
