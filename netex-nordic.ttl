@@ -839,9 +839,11 @@ nordic:Line a profile:ProfileClass ;
     profile:element "BusSubmode" ;
     profile:path "Line/TransportSubmode/BusSubmode" ;
     profile:cardinality "0..1" ;
-    profile:allowedValues ( "airportLinkBus" "expressBus" "localBus" "nightBus" "railReplacementBus" "regionalBus" "schoolBus" "sightseeingBus" "shuttleBus" "unknown" ) ;
+    profile:allowedValues ( "airportLinkBus" "expressBus" "localBus" "nightBus" "railReplacementBus" "regionalBus" "schoolBus" "sightseeingBus" "shuttleBus" "schoolAndPublicServiceBus" "unknown" ) ;
     skos:definition "Bus submode (localBus, regionalBus, expressBus, etc.) (Antu TRANSPORT_SUB_MODE_ON_LINE)"@en ;
-    nordic:provenance nordic:Baseline .
+    nordic:provenance nordic:Baseline ;
+    nordic:decision "NP-0001" ;
+    nordic:issue 68 .
 [] a profile:ProfileMember ;
     profile:memberOf nordic:Line ;
     profile:element "OperatorRef/@ref" ;
@@ -2197,9 +2199,11 @@ nordic:ServiceJourney a profile:ProfileClass ;
     profile:element "BusSubmode" ;
     profile:path "ServiceJourney/TransportSubmode/BusSubmode" ;
     profile:cardinality "0..1" ;
-    profile:allowedValues ( "airportLinkBus" "expressBus" "localBus" "nightBus" "railReplacementBus" "regionalBus" "schoolBus" "sightseeingBus" "shuttleBus" "unknown" ) ;
+    profile:allowedValues ( "airportLinkBus" "expressBus" "localBus" "nightBus" "railReplacementBus" "regionalBus" "schoolBus" "sightseeingBus" "shuttleBus" "schoolAndPublicServiceBus" "unknown" ) ;
     profile:severity sh:Warning ;
-    skos:definition "Transport submode (Antu TRANSPORT_SUB_MODE_ON_SERVICE_JOURNEY)"@en .
+    skos:definition "Transport submode (Antu TRANSPORT_SUB_MODE_ON_SERVICE_JOURNEY)"@en ;
+    nordic:decision "NP-0001" ;
+    nordic:issue 68 .
 [] a profile:ProfileMember ;
     profile:memberOf nordic:ServiceJourney ;
     profile:element "CoachSubmode" ;
